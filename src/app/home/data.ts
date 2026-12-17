@@ -1,16 +1,4 @@
-import { Component, ViewChild, OnInit } from '@angular/core';
-import { IgxGridComponent } from "igniteui-angular";
-
-@Component({
-  selector: 'app-root',
-  templateUrl: './app.component.html',
-  styleUrls: ['./app.component.scss']
-})
-export class AppComponent implements OnInit {
-  @ViewChild("grid1", { read: IgxGridComponent, static: true })
-  public grid1: IgxGridComponent;
-
-  public data: any[] = [
+export const DATA = [
     {
         ID: "ALFKI",
         CompanyName: "Alfreds Futterkiste",
@@ -97,12 +85,3 @@ export class AppComponent implements OnInit {
         Fax: "88.60.15.32"
     }
 ];
-  constructor() {
-  }
-  public ngOnInit(): void {
-  }
-
-  public onResize(event) {
-      this.grid1.endEdit(true);
-  }
-}
